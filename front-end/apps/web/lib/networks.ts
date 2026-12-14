@@ -1,5 +1,5 @@
 const CHAINS_URL =
-  "https://chains.hyperquery.xyz/active_chains?ecosystem=evm";
+  "https://chains.enviodev.xyz/active_chains?ecosystem=evm";
 const NETWORK_ALIASES: Record<string, string> = {
   ethereum: "eth",
   mainnet: "eth",
