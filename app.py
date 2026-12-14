@@ -32,10 +32,10 @@ logger = logging.getLogger(__name__)
 async def fetch_chain_data():
     # Get the full domain for Hyperquery chains from environment variable, with a default value
     hyperquery_chains_domain = os.environ.get(
-        'HYPERQUERY_CHAINS_DOMAIN', 'chains.hyperquery.xyz')
+        'HYPERQUERY_CHAINS_DOMAIN', 'chains.enviodev.xyz')
 
     # Use HTTPS for the default domain, HTTP for custom domain
-    protocol = 'https' if hyperquery_chains_domain == 'chains.hyperquery.xyz' else 'http'
+    protocol = 'https' if hyperquery_chains_domain == 'chains.enviodev.xyz' else 'http'
 
     async with aiohttp.ClientSession() as session:
         async with session.get(f'{protocol}://{hyperquery_chains_domain}/active_chains?ecosystem=evm') as response:
